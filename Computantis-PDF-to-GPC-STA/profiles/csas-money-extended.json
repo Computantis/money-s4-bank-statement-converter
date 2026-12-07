@@ -1,0 +1,17 @@
+{
+  "id": "csas-money-extended",
+  "name": "Česká spořitelna – Money (rozšířený GPC 075/076/078/079)",
+  "bank": "Česká spořitelna",
+  "bankCode": "0800",
+  "recordLengthBytes": 128,
+  "lineEnding": "CRLF",
+  "encoding": "Windows-1250",
+  "accountFormat": "internal",
+  "ascii": false,
+  "turnoverMarkers": "signed",
+  "includeExtendedText": true,
+  "extendedVariant": "076-078-079",
+  "currencyCode": null,
+  "currencyMode": "from-statement",
+  "validationStatus": "requires-money-acceptance-test"
+}

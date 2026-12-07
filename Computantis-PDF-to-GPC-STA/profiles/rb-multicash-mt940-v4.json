@@ -1,0 +1,20 @@
+{
+  "id": "rb-multicash-mt940-v4",
+  "bank": "Raiffeisenbank Česká republika",
+  "bankCode": "5500",
+  "bic": "RZBCCZPP",
+  "encoding": "CP852",
+  "lineEnding": "CRLF",
+  "accountField": "5500/ + 10-digit domestic account number",
+  "statementField": ":28:NNN/00001",
+  "field86": {
+    "debitTransactionCode": "010",
+    "creditTransactionCode": "020",
+    "type": "?00",
+    "counterparty": ["?26", "?32", "?33"],
+    "purpose": ["?27", "?28", "?60", "?61", "?62", "?63"],
+    "counterAccount": ["?30", "?31"]
+  },
+  "moneyS4Format": "SWIFT MT940 (MultiCash)",
+  "status": "Implemented from the official Raiffeisenbank MT940 v4 specification and reverse-tested with three real PDF statements; Money S4 acceptance remains a user-side test"
+}
