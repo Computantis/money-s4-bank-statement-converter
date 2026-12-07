@@ -1,0 +1,17 @@
+{
+  "id": "csob-gpc",
+  "name": "ČSOB – GPC (075/076/078/079)",
+  "bank": "ČSOB",
+  "bankCode": "0300",
+  "recordLengthBytes": 128,
+  "lineEnding": "CRLF",
+  "encoding": "Windows-1250",
+  "accountFormat": "normalized",
+  "ascii": false,
+  "turnoverMarkers": "zero",
+  "includeExtendedText": true,
+  "extendedVariant": "076-078-079",
+  "currencyCode": null,
+  "currencyMode": "from-statement",
+  "validationStatus": "verified-against-csob-samples"
+}
